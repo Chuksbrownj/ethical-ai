@@ -8,35 +8,31 @@
 ## Return the position where the string stops being a palindrome (if not one).
 
     # function declaration
-    def is_palindrome(raw_text):
-
-	# Convert the text to lowercase'A' and 'a' 
-	    text = raw_text.lower()
+def is_palindrome(raw_text):
+    # Convert the text to lowercase
+    text = raw_text.lower()
 
     # Remove spaces and special characters, leave letters and numbers
-    	cleaned_text = ""
-
-    	for char in text:
-    		
-    # checks if character is a letter or number
+    cleaned_text = ""
+    for char in text:
         if char.isalnum():
+            cleaned_text += char
 
-    # check if characters are letters or numbers
-        cleaned_text += char
+    # Reverse the cleaned text
+    reversed_text = cleaned_text[::-1]
 
-	# Reverse the cleaned text
-	    reversed_text = cleaned_text[::-1]
+    # Compare the cleaned text with the reversed text
+    if cleaned_text == reversed_text:
+        return "Yes, it's a palindrome"
+    else:
+        return "No, it's not"
 
-	# Compare the cleaned text with the reversed text
-	    if cleaned_text == reversed_text:
 
-            return "Yes, it's a palindrome"
-    	else:
-            return "No, it's not"
+    # Testing
+print(is_palindrome("racecar"))
+print(is_palindrome("hello"))
+print(is_palindrome("A man a plan a canal Panama"))
 
-    print(is_palindrome("racecar"))
-    print(is_palindrome("hello"))
-    print(is_palindrome("A man a plan a canal Panama"))
 
 
 ## 2. After your first attempt, ask AI:
