@@ -18,6 +18,7 @@
 
 
 ## Choose your lowest-rated skill and write 3 specific actions you'll take this week to improve it without relying on AI.
+Conceptual Understanding 1/5
 1. Learning basic syntax
 2. Practice
 3. Collaborate with other peers to learn
